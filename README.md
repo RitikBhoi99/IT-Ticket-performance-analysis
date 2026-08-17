@@ -1,4 +1,4 @@
-Absolutely. For this **new IT Ticket Analysis project**, I’d structure the GitHub repository in the **same professional style as your Zomato repository**, but tailored to the IT-support business case.
+IT-Ticket performace business case.
 
 Your project is especially strong because it analyzes **97,498 IT tickets across 5 years**, covers **50 agents**, and ends with concrete recommendations around training, automation, triage, and staffing.  
 
@@ -741,21 +741,3 @@ Upload these four files to the repository:
 The underlying analysis supports the major story very well: ticket volume rose from **13,051 in 2016 to 29,088 in 2020**, while satisfaction rose from **3.98 to 4.16**.  
 
 And the strongest operational insight is the **25× category resolution gap**—Hardware at 7.63 days versus Login Access at 0.31 days. 
-
-### Final repository appearance
-
-```text
-it-ticket-analysis-excel
-
-📄 .gitignore
-🖼️ 01-ticket-volume-analysis.png
-🖼️ 02-resolution-time-analysis.png
-🖼️ 03-category-resolution-analysis.png
-🖼️ 04-it-performance-dashboard.png
-📄 README.md
-📊 IT_Ticket_Analysis.xlsx
-📽️ IT_Ticket_Analysis.pptx
-📑 IT_Ticket_Project_Report.docx
-```
-
-This will give you a **second portfolio project with the same visual standard as your Zomato repository**, while making this one read like an actual **IT operations/business analytics case study** rather than an Excel assignment.
